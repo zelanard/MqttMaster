@@ -53,7 +53,7 @@ internal static class Program
             try
             {
                 string payloadText = e.ApplicationMessage.ConvertPayloadToString() ?? string.Empty;
-
+                
                 // Sanitize immediately
                 string sanitizedPayload = SanitizeJsonPayload(payloadText);
 
